@@ -103,14 +103,13 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 source /usr/share/nvm/init-nvm.sh
-set -o vi
 alias -g luarocks51="lua5.1 /usr/bin/luarocks"
 
 # My shitty bash programs
-alias -g shii="source ~/shit.sh"
-alias -g cdd="nvim ~/dirs"
-alias -g up="source ~/lasts.sh update"
-alias -g back="source ~/lasts.sh go"
+alias shii="source ~/shit.sh"
+alias cdd="nvim ~/dirs"
+alias up="source ~/lasts.sh update"
+alias back="source ~/lasts.sh go"
 alias -g img="kitten icat"
 alias -g addmusic="source ~/Music/add_music.sh"
 alias -g start-grind="termdown '0h 40m 30s' && notify-send 'You can now take a break.' 'Work time ended. '"
@@ -122,8 +121,12 @@ alias -g dotfiles="nvim ~/.dotfiles"
 # the bible app
 # primarily stores its data in: ~/.local/share/christ-cli
 alias -g bible="~/.bible"
-export EDITOR="nvim"
-
 
 # Added by Antigravity CLI installer
 export PATH="/home/excalibur/.local/bin:$PATH"
+export EDITOR="nvim"
+
+# For java things
+export GRAALVM_HOME="/home/excalibur/Downloads/graalvm-jdk-25i6-25.0.5.1_linux-x64_bin/graalvm-25.6.5.1+4.1"
+export JAVA_HOME="$GRAALVM_HOME"
+export PATH="$GRAALVM_HOME/bin:$PATH"

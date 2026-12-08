@@ -2,7 +2,7 @@
 [window]
 #startup_mode = "Fullscreen"
 padding = { x = 0, y = 0 }
-opacity = 1 
+opacity = 0.95 
 
 [font]
 size = 13
